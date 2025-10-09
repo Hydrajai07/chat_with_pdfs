@@ -67,3 +67,15 @@ HuggingFace Transformers
 FAISS
 PyPDF2
 dotenv
+
+Author
+
+Jai Aadhavan
+B.Tech CSE (AIML) | Dayananda Sagar University
+📧 jaiaadhav07@gmail.com
+
+🔗 GitHub: Hydrajai07
+🔗 LinkedIn: JAI AADHAVAN
+📝 License
+This project is licensed under the MIT License — you are free to use, modify, and distribute it.
+⭐ If you like this project, consider giving it a star on GitHub!
